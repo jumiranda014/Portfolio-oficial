@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Portfólio Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+<header>
+    <div>
+        <h1>Portfólio Escolar</h1>
+        <p>Organização e acompanhamento de alunos</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="alunos.html">Alunos</a>
+        <a href="turmas.html">Turmas</a>
+        <a href="cadastro.html">Cadastrar</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+
+    <main class="form-container">
+        <section class="form-card">
+            <h2>Novo aluno</h2>
+            <p>Preencha os dados para cadastrar um aluno.</p>
+
+            <form id="formCadastro">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" placeholder="Digite o nome" required>
+
+                <label for="turma">Turma</label>
+                <input type="text" id="turma" placeholder="Digite a turma" required>
+
+                <label for="area de experiencia">Area de experiencia</label>
+                <input type="text" id="area de experiencia" placeholder="Digite a area de experiencia" required>
+
+               <label for="certificados">Certificados</label>
+                <input type="text" id="certificados" placeholder="Digite os certificados" required>
+
+                <label for="ferramentas conhecidas">Ferramentas conhecidas</label>
+                <input type="text" id="ferramentas conhecidas" placeholder="Digite as ferramentas conhecidas" required>
+
+                <button type="submit">Cadastrar aluno</button>
+            </form>
+
+            <a href="index.html">Voltar para o início</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Portfólio Escolar © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

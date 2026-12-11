@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Portfólio Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>Portfólio Escolar</h1>
+        <p>Organização e acompanhamento de alunos</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="alunos.html">Alunos</a>
+        <a href="turmas.html">Turmas</a>
+        <a href="cadastro.html">Cadastrar aluno</a>
+        <a href="cadastroturma.html">Cadastrar turma</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="form-container">
+    <section class="form-card">
+
+        <p class="subtitulo">ÁREA RESTRITA</p>
+
+        <h2>Bem-vindo de volta!</h2>
+        <p>Entre com seus dados para acessar o Portfólio Escolar.</p>
+
+        <form id="formLogin">
+
+            <label for="email">E-mail</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Digite seu e-mail"
+                autocomplete="username"
+                required
+            >
+
+            <label for="senha">Senha</label>
+            <input
+                type="password"
+                id="senha"
+                name="senha"
+                placeholder="Digite sua senha"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit">Entrar</button>
+
+        </form>
+
+        <a href="index.html">Voltar para o início</a>
+
+    </section>
+</main>
+
+<footer>
+    <p>Portfólio Escolar © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
